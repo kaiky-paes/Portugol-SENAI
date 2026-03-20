@@ -42,7 +42,7 @@ fimescolha
 enquanto (cont <= qtd) faca
    escreva ("Qual o valor em reais que deseja converter? R$ ")
    leia (reais)
-   valor <- reais * vmoeda
+   valor <- reais / vmoeda
    escreval ("R$ ", reais, " em dólar é: US$ ", valor:2:2)
    cont <- cont + 1
 fimenquanto
